@@ -199,3 +199,9 @@ rushwind-shop/
 ## License
 
 [MIT](./LICENSE)
+
+<div align="center">
+
+**其疾如风。**——《孙子兵法 · 军争篇》
+
+</div>

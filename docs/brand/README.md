@@ -1,64 +1,34 @@
-# GoWind 风行 · 品牌视觉标识
+# RushWind Shop · 品牌视觉标识
 
-品牌主名 **GoWind**，中文名 **风行**。图形主题为「风」：速度、流动、汇聚。
-Admin 是产品线之一（另有 CMS / UBA / IM / Quant 量化等），因此采用**主品牌标识 + 产品名文字后缀**的架构：图形标与字标属于 GoWind 风行，产品不单独造标。
+图形标使用 **RushWind 家族主标**：品牌蓝（`#1978F3 → #0450C2`，左上 → 右下对角
+渐变）圆角徽章承载白色螺旋 R——外层主干右下弧端被斜切间隙干净截断，内层螺旋
+回旋甩出右下风尾，左侧两道渐隐风线。母版与家族全量变体维护在
+[RushWind 框架仓 `assets/logo/`](https://github.com/tx7do/rushwind)（几何单一源在
+rushwind-admin 仓 `frontend/admin/brand/tools/`），本仓只落产品需要的栅格产物。
 
-> **✅ 2026-09-10 已选定方案 B「旋涡 Vortex」并落地三端**（见文末落地记录）。可视化对比仍见 [preview.html](./preview.html)。
+产品线命名「RushWind + 产品名」，图形标不变，产品名作后缀。
+C 端商城（`frontend/app`）的 `--primary` 走语义绿（`#15803D`，白字实测 5.02:1），
+是已上线的既有识别，与图形标互不相干；改蓝是一次独立决策（需重做 `--success`
+色相避让并复测对比度）。
 
-## 色板（与 docs/design-language.md 同源）
+## 文件
 
-| 用途 | 值 |
-|---|---|
-| 品牌主色（权威值） | `hsl(212 100% 45%)` ≈ `#006BE6` |
-| 渐变亮端 | `#70B3FF` |
-| 渐变中段 | `#0D74F2` |
-| 渐变暗端 | `#005AC2` |
-| 应用图标底渐变 | `#1E7BFF` → `#0053BD`（135°） |
-| 中文名「风行」 | `#0D74F2`（实色） |
+| 文件 | 用途 |
+|:---|:---|
+| `rushwind-tile.svg` | 主徽标（= 框架仓主徽标同字节），根 README 头图 / 产品列表头像 |
+| `gust-*.svg` `vortex-*.svg` `wmark-*.svg` `wordmark.svg` `preview.html` `brand-render.html` | 历史方案稿（GoWind 时代选型对比），仅存档不再引用 |
 
-### 例外：C 端商城用语义绿（2026-10-30）
-
-上表是**品牌与 Admin 产品线**的权威蓝，`禁改色相`对它们继续有效。
-C 端商城（`frontend/app`）的 `--primary` 走绿色，是已上线的既有识别，不在本次范围内改蓝。
-
-- 单一来源：`frontend/app/app/assets/css/main.css` 的 `:root` / `.dark`（暗色只有 `.dark` 一份，`@media` 副本已删）。
-- 亮色 `--primary` = `hsl(142.4 71.9% 29.2%)` ≈ `#15803D`，白字实测 5.02:1；暗色保留 `hsl(142.1 86.2% 50.3%)`，但 `--primary-foreground` 改深绿墨，实测 11.74:1（原白字只有 1.56:1）。
-- 要把 C 端也换成品牌蓝，是一次独立决策：需重做 `--success` 的色相避让并复测上面这组对比度。
-
-## 文件清单
-
-| 方案 | 图形标 | 应用图标 | favicon | 横版组合 |
-|---|---|---|---|---|
-| A 阵风 Gust | `gust.svg` | `gust-tile.svg` | `gust-favicon.svg` | `gust-lockup.svg` |
-| B 旋涡 Vortex ✅ **已选定 v3** | `vortex.svg` | `vortex-tile.svg` | `vortex-favicon.svg` | `vortex-lockup.svg` |
-
-> v3 几何（2026-09-10 二次迭代）：双粗臂涡旋（外臂 r176/宽 84 扫 295°，内臂 r58/宽 54 扫 235°，缺口错位 ~125° 形成 S 形负空间气道），替代原三细弧版——16px favicon 与 32px 侧栏下辨识度显著更高。
-| C W 字标 Monogram | `wmark.svg` | `wmark-tile.svg` | `wmark-favicon.svg` | `wmark-lockup.svg` |
-
-公共资产：`wordmark.svg`（GOWIND + 风行 两行式几何字标）、`preview.html`、`vortex-login.svg`（登录页品牌插画 v2：旋涡主标 **24s/圈 缓旋**（SMIL animateTransform，以字形局部坐标为轴）+ 双层对旋虚线环流 + 轨道光点 + 四向漂移风痕 + GOWIND 几何字标签名；CSS 动效尊重 prefers-reduced-motion；已入三端代码）、`brand-render.html`（PNG 导出画布，改资产后可经 Playwright 截图重新生成）。
-
-## 落地记录（2026-09-10，方案 B）
+## 落位点（2026-12-12 换标）
 
 | 资产 | 目标 |
 |---|---|
-| `logo.png`（tile 200×200 透明底） | `react/public/`、`vue-element/public/`（补齐原 404）、`vue-element/src/assets/images/`（登录页头部 24px + 侧栏 LayoutLogo 32px）、`vue-vben/apps/admin/public/`（侧栏 + 认证页经 `preferences.logo.source`） |
-| `favicon.ico`（16/32/48 多尺寸） | 三端 `public/favicon.ico` |
-| `pwa-icon-192/512.png` | `vue-vben/apps/admin/public/` |
-| `vortex-login.svg` | 登录页品牌插画，三端同款：`vue-element/src/pages/core/login/icons/slogan.vue`、`react/src/components/bussiness/AuthLayout/icons/SloganIcon.tsx`（AuthLayout + UserLayout 共用）、`vue-vben/packages/effects/layouts/src/authentication/icons/slogan.vue`（替换原库存占位插画 87667-SVG8，float 动效保留） |
-
-vue-element / react / vben 三端 typecheck 门禁全部通过（2026-09-10）。PNG 导出管线：`brand-render.html` + Playwright 截图（omitBackground 保透明）+ Pillow 打包 ICO。
+| `logo.png`（128×128 徽章，四角真透明） | `frontend/admin/public/`、`frontend/admin/src/assets/images/`（侧栏 LayoutLogo）、`frontend/app/public/`（Nuxt 偏好 `logo.source`） |
+| `favicon.ico`（48/32/16 三档，圆角四角 alpha=0 断言钉死） | `frontend/admin/public/`、`frontend/app/public/` |
+| `logo.svg`（= 主徽标 SVG） | `frontend/app/public/`（BrandLogo 组件 + Nuxt `icon` link） |
+| 登录页品牌插画 `slogan.vue` | `frontend/admin/src/pages/core/login/icons/`（新标几何 + 品牌蓝动效版，与 rushwind-admin 三端同源） |
 
 ## 使用规则
 
-- 图形标为渐变描边，浅底/深底通用，无需出双版本；禁拉伸、禁改色相、禁加投影描边。
-- 字标（GOWIND + 风行）已全部转路径，不依赖字体，任何环境渲染一致。其中「风行」二字取自 **Noto Sans SC Bold**（SIL OFL 授权，可免费商用与嵌入）轮廓，经 fontTools 提取转路径。
-- `*-tile.svg`：512×512、圆角 116（≈22.6%），用于桌面/移动应用图标与产品列表头像；缩放即可。
-- `*-favicon.svg`：48 视窗简化形，16px 仍可辨识；生产 `favicon.ico` 由它导出 32/16 位 PNG 后打包。
-- 最小留白：图形标四周预留 ≥ 1/4 高度的净空。
-- 产品线命名：「GoWind + 产品名」（GoWind Admin / GoWind CMS / GoWind UBA / GoWind IM / GoWind Quant），图形标不变，产品名用系统字体作后缀。
-
-## 落地替换点（选定方案后）
-
-- react：`frontend/admin/react/public/logo.png`（200×200，由 tile SVG 导出 PNG）+ `src/core/preferences/config/default.ts` 的 `logo.source`
-- favicon：三端 `public/favicon.ico`（react / vue-element / vue-vben）
-- 登录页品牌区：按 `docs/design-language.md` 认证页规范（画布深底 + 表面卡 + float 动效）
+- 徽章四周预留 ≥ 1/4 高度的净空；最小可用 16px（favicon 已含此档）。
+- 禁拉伸、禁改渐变方向、禁加投影描边。
+- 浅色背景上的无底图形请用框架仓 `rushwind-icon-light.svg`。

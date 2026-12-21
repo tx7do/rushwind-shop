@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="docs/brand/rushwind-tile.svg" width="120" alt="RushWind Shop｜风行商城" />
+<img src="docs/brand/rushwind-tile.svg" width="120" alt="RushWind Shop · 疾风" />
 
-# RushWind Shop｜风行商城
+# RushWind Shop · 疾风
 
 [![Rust](https://img.shields.io/badge/Rust-1.81+-DEA584?logo=rust)](https://www.rust-lang.org/)
 [![Vue](https://img.shields.io/badge/Vue-3.x-4FC08D?logo=vuedotjs)](https://vuejs.org/)
@@ -17,7 +17,7 @@
 
 ## 项目简介
 
-RushWind Shop（风行商城）是一套面向出海场景的企业级多语言电商平台，后端基于
+RushWind Shop（疾风商城）是一套面向出海场景的企业级多语言电商平台，后端基于
 [RushWind](https://github.com/tx7do/rushwind) Rust 微服务框架，采用
 **Protobuf-first（契约驱动）** 工作流；前端后台基于 Vue 3 + TypeScript，店铺前台基于
 Nuxt + Vue 3。

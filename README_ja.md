@@ -4,7 +4,7 @@
 
 # RushWind Shop
 
-[English](./README_en.md) | [中文](./README.md) | **日本語**
+[English](./README.md) | [中文](./README_cn.md) | **日本語**
 
 [![Rust](https://img.shields.io/badge/Rust-1.81+-DEA584?logo=rust)](https://www.rust-lang.org/)
 [![Vue](https://img.shields.io/badge/Vue-3.x-4FC08D?logo=vuedotjs)](https://vuejs.org/)

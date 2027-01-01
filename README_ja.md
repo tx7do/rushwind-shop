@@ -4,8 +4,11 @@
 
 # RushWind Shop
 
+**グローバル市場向けのエンタープライズ多言語 EC プラットフォーム——Protobuf 契約駆動の Rust バックエンド + Vue 3 管理画面 + Nuxt ストアフロント**
+
 [English](./README.md) | [中文](./README_cn.md) | **日本語**
 
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Rust](https://img.shields.io/badge/Rust-1.81+-DEA584?logo=rust)](https://www.rust-lang.org/)
 [![Vue](https://img.shields.io/badge/Vue-3.x-4FC08D?logo=vuedotjs)](https://vuejs.org/)
 [![Nuxt](https://img.shields.io/badge/Nuxt-3.x-00DC82?logo=nuxt)](https://nuxt.com/)

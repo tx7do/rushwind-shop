@@ -12,6 +12,7 @@
 [![Docker](https://img.shields.io/badge/Docker-Ready-2463EB?logo=docker)](https://www.docker.com/)
 [![last commit](https://img.shields.io/github/last-commit/tx7do/rushwind-shop?label=last%20commit&color=8A8A2E)](https://github.com/tx7do/rushwind-shop/commits)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-2EA043)](https://github.com/tx7do/rushwind-shop/pulls)
+[![codecov](https://codecov.io/gh/tx7do/rushwind-shop/graph/badge.svg)](https://codecov.io/gh/tx7do/rushwind-shop)
 
 </div>
 
